@@ -1,0 +1,14 @@
+SAP Questions:
+
+https://www.sapignite.com/sap-abap-interview-questions-and-answers/.
+"How do you analyze a performance issue in SAP?"
+First, I use SAT (or SE30) to identify which ABAP method, function module, or internal table operation is consuming the most runtime. If the issue is database-related, I run ST05 SQL Trace to identify expensive SQL statements, missing indexes, full table scans, or excessive database calls. For end-to-end analysis, I can use ST12, which combines ABAP and SQL tracing.
+
+SAP interview question :
+
+Debugging 
+IDOC debugging
+ST22 
+Watchpoint
+SQL trace
+
