@@ -1,0 +1,80 @@
+
+SAP Concepts:
+
+Core ABAP - Through va irukanum its main
+CDS view and its extension
+AMDP
+ODATA
+RAP
+---------------
+Sap abap
+Hana (cds view , odata , amdp )
+Odata-creating , V4 vs V2 , classes used (mpc dpc) , authorization , passing raw files (images)
+Rap ( atleast basics and process to create )
+And your previous project works ( preferably enhancements ( badi , exits) idocs , ddic , forms )
+Btp basics if possible
+ 
+--------------------------------
+Clean core tech.
+BADI and its extension.
+CDS View and its extension.
+
+---------------------------------------------
+Performance tuning
+ATC Code checks
+Gen AI with SAP.
+
+----------------------------------------------------------------.
+
+✅ Core ABAP Foundation
+
+Strengthen classical ABAP (reports, ALV, BDC, BAPI, IDoc, Smartforms).
+Practice OOABAP and modern debugging.
+Master enhancements (BAdI, user exits, enhancement spots).
+Improve performance tuning (SQL trace, runtime analysis).
+
+✅ S/4HANA ABAP Upgrade
+
+Learn CDS Views with UI/Analytics annotations.
+Learn AMDP + SQLScript for HANA-optimized logic.
+Master new ABAP syntax (inline declarations, table expressions).
+Understand new Open SQL features.
+Learn RAP (ABAP Restful Programming Model) – managed & unmanaged.
+Practice embedded analytics with CDS consumption.
+
+✅ Fiori & OData
+
+Understand Fiori architecture & standard app extensibility.
+Learn OData v2/v4 service creation.
+Work with Fiori Elements + annotations.
+Learn basics of SAPUI5 (optional but helpful).
+
+✅ SAP BTP Skills
+
+Learn BTP Extension Suite basics.
+Use Business Application Studio (BAS).
+Understand CAP (Cloud Application Programming) basics.
+Learn to build side‑by‑side extensions on BTP.
+Practice API consumption using Destination service.
+Learn Event Mesh fundamentals.
+
+✅ Integration Skills
+
+Build and expose API/OData services.
+Learn basics of SAP CPI (Cloud Integration).
+Work with REST APIs and webhooks.
+Understand event-driven architecture.
+
+✅ S/4HANA Conversion & Clean Core
+
+Learn S/4 custom code remediation.
+Use ATC checks for S/4 readiness.
+Understand extensibility options (in‑app, side-by-side).
+Maintain clean core principles.
+
+✅ Optional Specializations
+
+ABAP on BTP (Steampunk).
+Techno-functional knowledge in SD/MM/FI/PP.
+SAP CPI integration expert path.
+Solution architect or technical lead path.
