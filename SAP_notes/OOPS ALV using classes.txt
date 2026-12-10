@@ -1,0 +1,78 @@
+OOPS ALV using classes:
+
+1. Create an ALV report using SALV classes that displays a list of purchase orders from the SAP standard table EKKO.
+
+TYPES: BEGIN OF ty_pur,
+         ebeln TYPE ebeln,
+         bsart TYPE bsart,
+         ekorg TYPE ekorg,
+         ernam TYPE ernam,
+       END OF ty_pur.
+
+DATA: it_pur   TYPE TABLE OF ty_pur,
+      alv_obj  TYPE REF TO cl_salv_table.
+
+SELECT-OPTIONS: s_ebeln FOR ebeln.
+
+START-OF-SELECTION.
+
+  " Get data
+  SELECT ebeln, bsart, ekorg, ernam
+    INTO TABLE @it_pur
+    FROM ekko
+    WHERE ebeln IN @s_ebeln.
+
+  IF it_pur IS NOT INITIAL.
+
+    TRY.
+        " Create ALV object
+        cl_salv_table=>factory(
+          IMPORTING r_salv_table = alv_obj
+          CHANGING  t_table      = it_pur
+        ).
+
+        " Set column headings
+        DATA(lo_columns) = alv_obj->get_columns( ).
+        lo_columns->set_optimize( ).
+
+        DATA(lo_column) = lo_columns->get_column( 'EBELN' ).
+        lo_column->set_short_text( 'PO Number' ).
+        lo_column->set_medium_text( 'Purchase Order Number' ).
+        lo_column->set_long_text( 'Purchase Order Document Number' ).
+
+        lo_column = lo_columns->get_column( 'BSART' ).
+        lo_column->set_short_text( 'Doc Type' ).
+        lo_column->set_medium_text( 'Document Type' ).
+        lo_column->set_long_text( 'Purchase Document Type' ).
+
+        lo_column = lo_columns->get_column( 'EKORG' ).
+        lo_column->set_short_text( 'Purch Org' ).
+        lo_column->set_medium_text( 'Purchasing Org' ).
+        lo_column->set_long_text( 'Purchasing Organization' ).
+
+        lo_column = lo_columns->get_column( 'ERNAM' ).
+        lo_column->set_short_text( 'Created By' ).
+        lo_column->set_medium_text( 'Creator' ).
+        lo_column->set_long_text( 'Created By User' ).
+
+        " Enable sorting by BSART
+        DATA(lo_sorts) = alv_obj->get_sorts( ).
+        lo_sorts->add_sort( 'BSART' ).
+
+        " Enable all functions
+        alv_obj->get_functions( )->set_all( ).
+
+        " Display ALV
+        alv_obj->display( ).
+
+      CATCH cx_salv_msg INTO DATA(lx_msg).
+        MESSAGE lx_msg->get_text( ) TYPE 'E'.
+    ENDTRY.
+
+  ELSE.
+    MESSAGE 'No data found for given selection' TYPE 'I'.
+  ENDIF.
+
+
+2.Create an ALV report using object-oriented programming that displays a list of employees.
+When the user double-clicks on a row, show a message with the employee's name and ID.

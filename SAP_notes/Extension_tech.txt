@@ -1,0 +1,35 @@
+On-Stack Extensibility Technologies
+
+Used when extending inside SAP S/4HANA while keeping the core clean.
+
+ABAP Cloud
+RAP (RESTful ABAP Programming Model)
+CDS Views (Core Data Services)
+Custom Business Objects
+Business Add-Ins (BAdIs) - Released/Cloud-compliant only
+Custom Fields & Logic App
+Fiori Elements
+SAP Fiori/UI5 Extensions
+Released APIs within S/4HANA
+Key User Extensibility Tools
+Developer Extensibility (Embedded Steampunk)
+Side-by-Side Extensibility Technologies
+
+Used when building applications outside S/4HANA, primarily on SAP BTP.
+
+SAP BTP (Business Technology Platform)
+SAP CAP (Cloud Application Programming Model)
+Node.js
+Java
+SAP BTP ABAP Environment (Steampunk)
+SAP Build Apps
+SAP Build Process Automation
+SAP Build Work Zone
+SAP Integration Suite
+SAP Event Mesh
+SAP HANA Cloud
+SAP AI Core / AI Services
+REST APIs / OData APIs
+SAP Cloud SDK
+Kyma Runtime
+Business Events Integration

@@ -1,0 +1,22 @@
+Idoc creations:
+
+we31 - segment
+we30 - idoc type
+we81 - msg type
+we82 - link creation.
+----
+logical system - sale.
+assign it to the client - sale.
+------
+RFC destination - sm59 - receiver name,portal and so on.
+RFC port - we21.
+---
+partner profile- we20.(ob & ib)
+----
+outbound prog
+-----
+inbound prog
+bd51 - FM characteristics
+we57 - Assign inbound FM to idoc
+we42 - IB process code
+

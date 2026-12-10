@@ -1,0 +1,26 @@
+----------
+OData :---
+----------
+
+Entity Type vs Entity Set
+ ✅ GET_ENTITY vs GET_ENTITYSET
+----------------------------------------
+ ✅ Association vs Navigation Property
+ ✅ Navigation Property vs Navigation Path
+ ✅ Cardinality (1:1, 1:N, N:N)
+ ✅ Service Registration
+----------------------------------------
+ ✅ CRUD ↔ HTTP Methods
+----------------------------------------
+ ✅ Filters (IT_FILTER_SELECT_OPTIONS)
+----------------------------------------
+ ✅ Deep Entity
+ ✅ Expand  
+----------------------------------------
+ ✅ Function Import
+----------------------------------------
+ ✅ Stream Handling
+----------------------------------------
+ ✅ System Alias
+ ✅ Error Handling
+----------------------------------------
